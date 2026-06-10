@@ -22,16 +22,16 @@ Technologies Used
 
 Supportde Commands
 
- hi
- how are you?
- what is your name?
- time
- date
- addition  10 20
- subtract 60 40
- multiply 5 6
- divide 100 5
- bye
+* hi
+* how are you?
+* what is your name?
+* time
+* date
+* addition  10 20
+* subtract 60 40
+* multiply 5 6
+* divide 100 5
+* bye
 
 
 Project Structure
