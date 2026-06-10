@@ -1,0 +1,159 @@
+You: hi
+Chatbot: Hello!
+
+You: how are you?
+Chatbot: I am fine, thank you for asking.
+
+You: time
+Chatbot: The current time is 13:17:00
+
+You: date
+Chatbot: Today's date is 2026-06-09
+
+You: bye
+Chatbot: Goodbye!
+
+You: hi
+Chatbot: Hello!
+
+You: how are yoy?
+Chatbot: I am sorry, I don't understand that.
+
+You: hi
+Chatbot: Hello!
+
+You: how are you?
+Chatbot: I am fine, thank you for asking.
+
+You: what is your name?
+Chatbot: My name is Chatbot.
+
+You: time
+Chatbot: The current time is 13:27:42
+
+You: date
+Chatbot: Today's date is 2026-06-09
+
+You: what is your name?
+Chatbot: My name is Chatbot.
+
+You: hi
+Chatbot: Hello!
+
+You: time
+Chatbot: The current time is 13:28:07
+
+You: date
+Chatbot: Today's date is 2026-06-09
+
+You: bye
+Chatbot: Goodbye!
+
+You: hi
+Chatbot: Hello!
+
+You: hello
+Chatbot: I am sorry, I don't understand that.
+
+You: time
+Chatbot: The current time is 13:36:18
+
+You: how are you?
+Chatbot: I am fine, thank you for asking.
+
+You: what is your name?
+Chatbot: My name is Chatbot.
+
+You: date
+Chatbot: Today's date is 2026-06-09
+
+You: hi
+Chatbot: Hello!
+
+You: bye
+Chatbot: Goodbye!
+
+You: hi
+Chatbot: Hello!
+
+You: hi
+Chatbot: Hello!
+
+You: hello
+Chatbot: I am sorry, I don't understand that.
+
+You: hbareu
+Chatbot: I am sorry, I don't understand that.
+
+You: jyhgdy
+Chatbot: I am sorry, I don't understand that.
+
+You: eiuhb
+Chatbot: I am sorry, I don't understand that.
+
+You: jbeiuf
+Chatbot: I am sorry, I don't understand that.
+
+You: hi
+Chatbot: Hello!
+
+You: how are you?
+Chatbot: I am fine, thank you for asking.
+
+You: what is your name?
+Chatbot: My name is Chatbot.
+
+You: time
+Chatbot: The current time is 13:44:29
+
+You: date
+Chatbot: Today's date is 2026-06-09
+
+You: add 10 20
+Chatbot: The result of addition is 30.0
+
+You: sub 50,20
+Chatbot: I am sorry, I don't understand that.
+
+You: sub 50 20
+Chatbot: I am sorry, I don't understand that.
+
+You: substract 50 20
+Chatbot: I am sorry, I don't understand that.
+
+You: subtract 50 20
+Chatbot: The result of subtraction is 30.0
+
+You: add 40  60
+Chatbot: The result of addition is 100.0
+
+You: divide 60 5
+Chatbot: The result of division is 12.0
+
+You: bye
+Chatbot: Goodbye!
+
+You: 
+Chatbot: I am sorry, I don't understand that.
+
+You: hello
+Chatbot: I am sorry, I don't understand that.
+
+You: time
+Chatbot: The current time is 11:30:03
+
+You: date
+Chatbot: Today's date is 2026-06-10
+
+You: who are you?
+Chatbot: I am sorry, I don't understand that.
+
+You: who are you ?
+Chatbot: I am sorry, I don't understand that.
+
+You: add 10 50
+Chatbot: The result of addition is 60.0
+
+You: add 2e 45
+Chatbot: please enter valid numbers.
+
